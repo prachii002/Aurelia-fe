@@ -1,42 +1,41 @@
 {
-    "title": "WORLD OF AURÉLIA",
-    "sections": [
-        {
-        "id": "heritage",
-        "tag": "OUR HERITAGE",
-        "title": "Crafted with Intention",
-        "description": "Every piece at Aurélia tells a story of meticulous craftsmanship, born from the heart of raw materials and refined for the modern soul.",
-        "image": "/public/ii.jpg",
-        "cta": "Discover More",
-        "isCentered": true 
-        },
-        {
-        "id": "muse",
-        "tag": "THE MUSE COLLECTION",
-        "title": "Modern Elegance",
-        "description": "Inspired by the architectural lines of the modern woman, celebrating strength and grace.",
-        "image": "/public/gg.png",
-        "cta": "View Collection",
-        "isReversed": false
-        },
-        {
-        "id": "lifestyle",
-        "tag": "LIFESTYLE",
-        "title": "The Aurélia Aesthetic",
-        "description": "A curation of moments, textures, and light that define our minimalist philosophy.",
-        "image": "/public/Lifestyle.jpg",
-        "cta": "Explore",
-        "isReversed": true
-        },
+  "title": "WORLD OF AURÉLIA",
+  "sections": [
+    {
+      "id": "heritage",
+      "tag": "OUR HERITAGE",
+      "title": "Crafted with Intention",
+      "description": "Every piece at Aurélia tells a story of meticulous craftsmanship, born from the heart of raw materials and refined for the modern soul.",
+      "image": "ii.jpg",
+      "cta": "Discover More",
+      "isCentered": true
+    },
+    {
+      "id": "muse",
+      "tag": "THE MUSE COLLECTION",
+      "title": "Modern Elegance",
+      "description": "Inspired by the architectural lines of the modern woman, celebrating strength and grace.",
+      "image": "gg.png",
+      "cta": "View Collection",
+      "isReversed": false
+    },
+    {
+      "id": "lifestyle",
+      "tag": "LIFESTYLE",
+      "title": "The Aurélia Aesthetic",
+      "description": "A curation of moments, textures, and light that define our minimalist philosophy.",
+      "image": "Lifestyle.jpg",
+      "cta": "Explore",
+      "isReversed": true
+    },
 
-
-        {
-    "id": "gem",
-    "tag": "Birthstone",
-    "title": "The Celestial Sapphire",
-    "description": "Prized for centuries as a symbol of the heavens, the sapphire's deep blue hues were once believed to protect against envy and harm. As the second hardest gemstone after diamond, it represents a perfect marriage of celestial beauty and enduring strength.",
-    "image": "Gem.jpg",
-    "cta": "Explore"
-        }
-    ]
+    {
+      "id": "gem",
+      "tag": "Birthstone",
+      "title": "The Celestial Sapphire",
+      "description": "Prized for centuries as a symbol of the heavens, the sapphire's deep blue hues were once believed to protect against envy and harm. As the second hardest gemstone after diamond, it represents a perfect marriage of celestial beauty and enduring strength.",
+      "image": "Gem.jpg",
+      "cta": "Explore"
     }
+  ]
+}
