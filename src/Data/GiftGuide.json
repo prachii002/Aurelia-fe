@@ -1,0 +1,58 @@
+[
+  {
+    "id": "g1",
+    "title": "The Milestone Anniversary",
+    "description": "Mark a lifetime of love with our most exquisite diamonds. Because some moments deserve to be frozen in light and gold.",
+    "mainImage": "pearl.jpg",
+    "buttonText": "Celebrate Forever",
+    "galleryImages": []
+  },
+  {
+    "id": "g4",
+    "title": "The Everyday Sparkle",
+    "description": "Who says you need a reason? Turn an ordinary Tuesday into an unforgettable memory with delicate pieces designed for daily brilliance.",
+    "mainImage": "ever.jpg",
+    "buttonText": "Gift Just Because",
+    "galleryImages": []
+  },
+  {
+    "id": "g2",
+    "title": "A Promise Kept",
+    "description": "Simple, elegant bands designed for the first step of your journey together. The perfect beginning to your 'always'.",
+    "mainImage": "promise.jpg",
+    "buttonText": "Shop Promise Rings",
+    "galleryImages": []
+  },
+  {
+    "id": "g3",
+    "title": "To Me, From Me",
+    "description": "The 'Self-Gift' collection. Celebrate your own hard work and personal milestones with a piece that says you've arrived.",
+    "mainImage": "e1.jpg",
+    "buttonText": "Treat Yourself",
+    "galleryImages": []
+  },
+  {
+    "id": "g5",
+    "title": "The Celestial Orbit",
+    "description": "Hand-carved 18k gold hoops featuring pavé-set diamonds that capture the light from every angle.",
+    "mainImage": "e2.jpg",
+    "buttonText": "Explore Hoops",
+    "galleryImages": []
+  },
+  {
+    "id": "g6",
+    "title": "A Moment In Time",
+    "description": "A delicate silk-cord bracelet featuring a single, ethically sourced South Sea pearl.",
+    "mainImage": "day.jpg",
+    "buttonText": "View Bracelet",
+    "galleryImages": []
+  },
+  {
+    "id": "g7",
+    "title": "The Heirloom Signet",
+    "description": "A modern take on the vintage signet ring, polished to a mirror finish for a bold yet clean look.",
+    "mainImage": "e3.jpg",
+    "buttonText": "Shop Rings",
+    "galleryImages": []
+  }
+]

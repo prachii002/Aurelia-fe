@@ -1,0 +1,27 @@
+{
+    "jewelryCollection": [
+        {
+        "id": 1,
+        "name": "Balance Arm Neo Earrings",
+        "category": "Earrings",
+        "productImage": "e1.jpg",
+        "lifestyleVideo": "vid.mp4"
+        },
+        {
+        "id": 2,
+        "name": "Emerald Cut Aquamarine Drops",
+        "category": "Fine Jewellery",
+        "productImage": "e2.jpg",
+        "lifestyleVideo": "vid.mp4"
+        },
+
+
+        {
+        "id": 2,
+        "name": "Emerald Cut Aquamarine Drops",
+        "category": "Fine Jewellery",
+        "productImage": "e3.jpg",
+        "lifestyleVideo": "vid.mp4"
+        }
+    ]
+    }

@@ -1,0 +1,62 @@
+[
+    {
+        "id": 1,
+        "category": "Rings",
+        "slug": "/category/rings",
+        "title": "RINGS",
+        "subtitle": "Crafted to celebrate forever",
+        "description": "Discover timeless diamond, gold, and engagement rings designed for every special moment.",
+        "buttonText": "Explore Collection",
+        "mainImage": "ring.jpg",
+        "galleryImages": [
+        "ring.jpg",
+        "Riing.jpg",
+        "ring2.jpg"
+        ]
+    },
+    {
+        "id": 2,
+        "category": "Bracelets",
+        "slug": "/category/bracelets",
+        "title": "BRACELETS",
+        "subtitle": "Grace wrapped around your wrist",
+        "description": "Beautifully crafted bracelets that blend elegance, charm, and everyday sophistication.",
+        "buttonText": "Explore Collection",
+        "mainImage": "mini.jpg",
+        "galleryImages": [
+     "mini.jpg",
+        "Bracelet.jpg",
+        "Gbrac.jpg"
+        ]
+    },
+    {
+        "id": 3,
+        "category": "Earrings",
+        "slug": "/category/earrings",
+        "title": "EARRINGS",
+        "subtitle": "Sparkle that speaks softly",
+        "description": "From studs to statement pieces, find earrings that complete your perfect look.",
+        "buttonText": "Explore Collection",
+        "mainImage": "",
+        "galleryImages": [
+        "Earings.jpg",
+        "im.jpg",
+        "ew.jpg"
+        ]
+    },
+    {
+        "id": 4,
+        "category": "Neckpieces",
+        "slug": "/category/neckpieces",
+        "title": "NECKPIECES",
+        "subtitle": "Luxury that rests close to your heart",
+        "description": "Elegant necklaces and pendants designed to make every outfit unforgettable.",
+        "buttonText": "Explore Collection",
+        "mainImage": "Back.jpg",
+        "galleryImages": [
+        "Back.jpg",
+        "Instagram.jpg",
+        ""
+        ]
+    }
+    ]

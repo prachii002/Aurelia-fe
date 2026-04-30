@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+  <defs>
+    <radialGradient id="pearlGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#FFFFFF; stop-opacity:1" />
+      <stop offset="70%" style="stop-color:#F8F8F8; stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E8DCCA; stop-opacity:1" />
+    </radialGradient>
+  </defs>
+  
+  <circle cx="50%" cy="50%" r="40" fill="none" stroke="#DCC7A1" stroke-width="4" opacity="0.6">
+    <animate attributeName="r" from="40" to="48" dur="1.5s" begin="0s" repeatCount="indefinite" />
+    <animate attributeName="opacity" from="0.6" to="0.1" dur="1.5s" begin="0s" repeatCount="indefinite" />
+  </circle>
+  
+  <circle cx="50%" cy="50%" r="18" fill="url(#pearlGradient)" />
+</svg>

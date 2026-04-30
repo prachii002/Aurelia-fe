@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "title": "Customer Service Live Chat",
+    "description": "Need help? Speak to our Customer Service team via chat.",
+    "icon": "MessageSquare"
+  },
+  {
+    "id": 2,
+    "title": "Book an Appointment",
+    "description": "Book an appointment with our Experts in your local store.",
+    "icon": "Calendar"
+  },
+  {
+    "id": 3,
+    "title": "Care & Maintenance",
+    "description": "Explore answers to our FAQs or connect with our Service team.",
+    "icon": "Bell"
+  },
+  {
+    "id": 4,
+    "title": "Gift Services",
+    "description": "Add a personalized touch with our bespoke wrapping.",
+    "icon": "Gift"
+  }
+]
