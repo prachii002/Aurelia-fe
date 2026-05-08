@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { Link } from 'react-router-dom';
 
 const AllCard = ({ data }) => {
     const [currentIndex, setCurrentIndex] = useState(0);
@@ -21,7 +22,7 @@ const AllCard = ({ data }) => {
     return (
         <div className="group cursor-pointer flex flex-col items-center">
             {/* Image Container */}
-            <div className="relative w-full aspect-[4/5] overflow-hidden bg-white mb-6">
+            <div className="relative w-full aspect-4/5 overflow-hidden bg-white mb-6">
                 
                 {/* Images */}
                 {images.map((img, index) => (
@@ -74,9 +75,12 @@ const AllCard = ({ data }) => {
                     <p className="text-[11px] text-gray-500 font-light leading-relaxed mb-5 uppercase tracking-wider">
                         {data.description}
                     </p>
-                    <button className="border border-gray-900 text-gray-900 px-8 py-2.5 text-[10px] tracking-[0.2em] uppercase hover:bg-black hover:text-white transition-all duration-300">
-                        {data.buttonText}
-                    </button>
+                    <Link 
+                        to="/collections/rings" 
+                        className="border border-gray-900 text-gray-900 px-8 py-2.5 text-[10px] tracking-[0.2em] uppercase hover:bg-black hover:text-white transition-all duration-300 inline-block"
+                    >
+                        Explore Collection
+                    </Link>
                 </div>
 
                 <div className="w-8 h-[1px] bg-gray-300 mt-4 transition-all duration-500 group-hover:w-0" />

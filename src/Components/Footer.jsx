@@ -4,7 +4,7 @@ const Footer = () => {
     return (
         <footer className="text-gray-800 body-font bg-white border-t border-gray-100 uppercase">
     
-        <div className="container px-5 py-16 mx-auto">
+        <div className="container px-5 py-7.5 mx-auto">
             <div className="flex flex-col items-center text-center">
             <h2 className="tracking-[0.2em] text-sm font-semibold mb-8 text-gray-900">
                 SUBSCRIBE TO OUR NEWSLETTER

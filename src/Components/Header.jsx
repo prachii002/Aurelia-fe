@@ -1,10 +1,13 @@
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect, useContext } from "react";
 import { Link } from "react-router-dom";
 import { FiSearch, FiUser, FiHeart, FiShoppingBag, FiMenu, FiX } from "react-icons/fi";
+import { AuthContext } from "../Store/Index";
 
 function Header() {
     const [isMenuOpen, setIsMenuOpen] = useState(false);
     const [isScrolled, setIsScrolled] = useState(false);
+    const { user, logout ,cart, wishlist} = useContext(AuthContext);
+    
 
     const navLinks = [
         { name: "Home", path: "/" },
@@ -16,77 +19,92 @@ function Header() {
     ];
 
     useEffect(() => {
-        const handleScroll = () => {
-            setIsScrolled(window.scrollY > 50);
-        };
+        const handleScroll = () => setIsScrolled(window.scrollY > 50);
         window.addEventListener("scroll", handleScroll);
         return () => window.removeEventListener("scroll", handleScroll);
     }, []);
 
+    const textColor = isScrolled ? "text-black" : "text-white";
+
     return (
         <>
-            <header className="fixed top-0 left-0 w-full z-50 transition-all duration-300">
-                {/* Dynamic Background */}
-                <div className={`absolute inset-0 -z-10 h-full transition-all duration-500 ${
-                    isScrolled ? "bg-white/10 backdrop-blur-sm shadow-sm" : "bg-gradient-to-b from-black/50 to-transparent"
+            <header className="fixed top-0 left-0 w-full z-50 h-20 md:h-24 flex items-center px-6 md:px-10 transition-all duration-300">
+                {/* Background Layer */}
+                <div className={`absolute inset-0 -z-10 transition-all duration-500 ${
+                    isScrolled ? "bg-white shadow-md" : "bg-linear-to-b from-black/50 to-transparent"
                 }`} />
 
-                <div className="max-w-[1440px] mx-auto px-6 md:px-10 h-20 md:h-24 flex items-center justify-between">
+                {/* Left: Menu Toggle */}
+                <div className="flex-1">
+                    <button onClick={() => setIsMenuOpen(true)} className={`text-2xl hover:text-secondary transition-colors ${textColor}`}>
+                        <FiMenu />
+                    </button>
+                </div>
+
+                {/* Center: Brand Logo */}
+                <div className="text-center">
+                    <h1 className={`text-xl md:text-3xl font-serif tracking-[0.3em] transition-colors duration-500 ${textColor}`}>
+                        AURÉLIA
+                    </h1>
+                    <p className="text-[8px] tracking-[0.4em] text-secondary uppercase mt-0.5">Fine Jewellery</p>
+                </div>
+
+                {/* Right: Action Icons */}
+                <div className={`flex-1 flex justify-end items-center space-x-6 text-xl transition-colors duration-500 ${textColor}`}>
+                    <FiSearch className="cursor-pointer hover:text-secondary" />
+
                     
-                    {/* LEFT: Menu Toggle Icon */}
-                    <div className="flex-1 flex items-center">
-                        <button 
-                            onClick={() => setIsMenuOpen(true)}
-                            className={`text-2xl transition-colors duration-500 hover:text-secondary ${
-                                isScrolled ? "text-black" : "text-white"
-                            }`}
-                        >
-                            <FiMenu />
-                        </button>
-                        <span className={`hidden md:block text-[10px] tracking-[0.3em] uppercase ml-4 transition-colors ${
-                            isScrolled ? "text-gray-500" : "text-white/80"
-                        }`}></span>
-                    </div>
+                    <Link to="/wishlist" className="relative cursor-pointer group hidden md:block">
+    <FiHeart className="group-hover:text-secondary" />
 
-                    {/* CENTER: Logo */}
-                    <div className="text-center flex flex-col items-center">
-                        <h1 className={`text-xl md:text-3xl font-serif tracking-[0.3em] transition-colors duration-500 ${
-                            isScrolled ? "text-black" : "text-white"
-                        }`}>
-                            AURÉLIA
-                        </h1>
-                        <p className="text-[8px] md:text-[9px] tracking-[0.4em] text-secondary uppercase mt-0.5">Fine Jewellery</p>
-                    </div>
+    {wishlist?.length > 0 && (
+        <span className="absolute -top-2 -right-2 bg-rose-500 text-white font-bold text-[8px] w-4 h-4 flex items-center justify-center rounded-full">
+            {wishlist.length}
+        </span>
+    )}
 
-                    {/* RIGHT: Social Icons */}
-                    <div className={`flex-1 flex items-center justify-end space-x-6 text-lg md:text-xl transition-colors duration-500 ${
-                        isScrolled ? "text-black" : "text-white"
-                    }`}>
-                        <Link to="/search" className="hover:text-secondary"><FiSearch /></Link>
-                        <Link to="/profile" className="hover:text-secondary transition-colors">
-        <FiUser />
-    </Link>
-                        <Link to="/wishlist" className="hover:text-secondary hidden md:block"><FiHeart /></Link>
-                        <div className="relative cursor-pointer group">
-                            <FiShoppingBag className="group-hover:text-secondary" />
-                            <span className="absolute -top-2 -right-2 bg-secondary text-white font-bold text-[8px] w-4 h-4 flex items-center justify-center rounded-full">0</span>
+</Link>
+                    
+                    {user ? (
+                        <div className="flex items-center space-x-4">
+                            <span className="text-[10px] tracking-[0.2em] uppercase opacity-70">
+                                {user.email}
+                            </span>
+                            <span className="h-3 w-[1px] bg-gray-400"></span>
+                            <button 
+                                onClick={logout} 
+                                className="text-[10px] tracking-[0.2em] uppercase font-bold hover:text-secondary transition-colors"
+                            >
+                                Logout
+                            </button>
                         </div>
-                    </div>
+                    ) : (
+                        <Link to="/log-in" className="hover:text-secondary">
+                            <FiUser />
+                        </Link>
+                    )}
+
+                    <Link to="/cart" className="relative cursor-pointer group">
+                        <FiShoppingBag className="group-hover:text-secondary" />
+                        {cart?.length > 0 && (
+                            <span className="absolute -top-2 -right-2 bg-red-600 text-white font-bold text-[8px] w-4 h-4 flex items-center justify-center rounded-full">
+                                {cart.length}
+                            </span>
+                        )}
+                    </Link>
                 </div>
             </header>
 
             {/* FULLSCREEN OVERLAY MENU */}
-            <div className={`fixed inset-0 z-[60] transition-all duration-700 ease-in-out ${
+            <div className={`fixed inset-0 z-60 transition-all duration-700 ease-in-out ${
                 isMenuOpen ? "translate-x-0" : "-translate-x-full"
             }`}>
-                {/* Backdrop Blur */}
                 <div 
                     className="absolute inset-0 bg-black/40 backdrop-blur-sm"
                     onClick={() => setIsMenuOpen(false)}
                 />
                 
-                {/* Sidebar Content */}
-                <div className="relative w-full max-w-sm h-full bg-[#F9F6F3] p-10 flex flex-col">
+                <div className="relative w-full max-w-sm h-full bg-secondary p-10 flex flex-col">
                     <button 
                         onClick={() => setIsMenuOpen(false)}
                         className="text-2xl self-end text-gray-800 hover:text-black transition-colors"
@@ -107,7 +125,6 @@ function Header() {
                         ))}
                     </nav>
 
-                    {/* Footer of Menu */}
                     <div className="mt-auto border-t border-gray-200 pt-8">
                         <p className="text-[10px] tracking-[0.2em] text-gray-400 uppercase">Customer Service</p>
                         <p className="text-[11px] tracking-[0.1em] text-gray-700 mt-2">contact@aurelia.com</p>

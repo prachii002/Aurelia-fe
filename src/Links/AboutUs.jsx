@@ -1,6 +1,6 @@
 function AboutUs() {
   return (
-    <>
+    <main className="flex flex-col w-full pt-20 md:pt-24">
     <section className="w-full h-[900px] flex flex-col md:flex-row bg-[#F9F8F6] overflow-hidden">
 
       <div className="w-full md:w-1/2 relative h-full overflow-hidden">
@@ -132,14 +132,7 @@ function AboutUs() {
     </div>
   </div>
 </section>
-
-
-
-
-
-
-    
-    </>
+    </main>
   );
 };
 

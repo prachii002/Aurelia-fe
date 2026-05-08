@@ -1,58 +1,77 @@
-import Header from './Components/Header.jsx'
-import { Routes, Route, createBrowserRouter, RouterProvider } from 'react-router-dom'
-import Home from './Links/Home.jsx'
-import AboutUs from './Links/AboutUs.jsx'
-import NewArrivals from './Links/NewArrivals.jsx'
-import Engagement from './Links/Engagement.jsx'
-import Footer from './Components/Footer.jsx' 
-import CollectionPage  from './Links/Collection.jsx';
-import AppLayout from './Components/Layout/AppLayout.jsx'
+import Header from "./Components/Header.jsx";
+import {
+  Routes,
+  Route,
+  createBrowserRouter,
+  RouterProvider,
+} from "react-router-dom";
+import Home from "./Links/Home.jsx";
+import AboutUs from "./Links/AboutUs.jsx";
+import NewArrivals from "./Links/NewArrivals.jsx";
+import Engagement from "./Links/Engagement.jsx";
+import Footer from "./Components/Footer.jsx";
+import CollectionPage from "./Links/Collection.jsx";
+import AppLayout from "./Components/Layout/AppLayout.jsx";
+import Login from "./Forms/Login.jsx";
+import RingProductCard from "./Cards/ProductCard.jsx";
+import Explorecollection from "./Pages/Explorecollection.jsx";
+import Cart from "./cart/Cart.jsx";
+import Wishlist from "./cart/Wishlist.jsx";
+import WishlistPage from "./cart/WishlistPage.jsx";
+import ProductDetails from "./Pages/ProductDetails.jsx";
+import RingsData from "./Data/Rings.json";
 function App() {
   const routs = createBrowserRouter([
     {
-      path : '/',
-      element : <AppLayout/>,
-      children : [
+      path: "/",
+      element: <AppLayout />,
+      children: [
         {
-          path : '/',
-          element : <Home/>
+          path: "/",
+          element: <Home />,
         },
         {
-          path : '/collection',
-          element : <CollectionPage/>
+          path: "/collection",
+          element: <CollectionPage />,
         },
         {
-          path : '/engagement',
-          element : <Engagement/>
+          path: "/engagement",
+          element: <Engagement />,
         },
         {
-          path : '/new-arrivals',
-          element : <NewArrivals/>
+          path: "/new-arrivals",
+          element: <NewArrivals />,
         },
         {
-          path : '/about-us',
-          element : <AboutUs/>
-        }
-      ]       
-    }
-  ])
+          path: "/about-us",
+          element: <AboutUs />,
+        },
+        { path: "/wishlist", element: <WishlistPage /> },
+        {
+          path: "/collections/rings",
+          element: <Explorecollection />,
+        },
+        {
+          path: "/cart",
+          element: <Cart />,
+        },
+        {
+          path: "/wishlist",
+          element: <Wishlist />,
+        },
+        {
+          path: "/product/:id",
+          element: <ProductDetails products={RingsData} />,
+        },
+        {
+          path: "/log-in",
+          element: <Login />,
+        },
+      ],
+    },
+  ]);
 
-  return <RouterProvider router={routs} />
-
-  // return (
-  //   <>
-  //     <Header />
-  //     // <Routes>
-  //     //   <Route path="/" element={<Home />} />
-  //     //   <Route path="/collection" element={<CollectionPage />} />
-  //     //   <Route path="/engagement" element={<Engagement />} />
-  //     //   <Route path="/new-arrivals" element={<NewArrivals />} />
-  //     //   <Route path="/about-us" element={<AboutUs />} />
-  //     // </Routes> 
-
-  //     <Footer /> 
-  //   </>
-  // )
+  return <RouterProvider router={routs} />;
 }
 
-export default App
+export default App;

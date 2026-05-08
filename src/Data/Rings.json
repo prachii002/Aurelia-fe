@@ -1,0 +1,181 @@
+[
+  {
+    "id": 1,
+    "title": "Vittore Eternity Ring",
+    "category": "rings",
+    "price": 5450,
+    "mainImage": "/ever.jpg",
+    "galleryImages": [""],
+    "description": "A timeless classic featuring shimmering clear stones."
+  },
+  {
+    "id": 2,
+    "title": "Angelic Square Ring",
+    "category": "rings",
+    "price": 2827,
+    "mainImage": "/ew.jpg",
+    "galleryImages": [],
+    "description": "Elegant square-cut crystal surrounded by a pavé halo."
+  },
+  {
+    "id": 3,
+    "title": "Mesmera Cockail Ring",
+    "category": "rings",
+    "price": 12000,
+    "mainImage": "/gg.png",
+    "galleryImages": [],
+    "description": "Bold oversized crystal for a dramatic statement look."
+  },
+  {
+    "id": 4,
+    "title": "Constella Band",
+    "category": "rings",
+    "price": 2900,
+    "mainImage": "/ii.jpg",
+    "galleryImages": [],
+    "description": "Inspired by the cosmos, featuring brilliant round-cut stones."
+  },
+  {
+    "id": 5,
+    "title": "Matrix Twist Ring",
+    "category": "rings",
+    "price": 8880,
+    "mainImage": "/im.jpg",
+    "galleryImages": [],
+    "description": "A fluid, twisted design encrusted with emerald-green stones."
+  },
+  {
+    "id": 6,
+    "title": "Ortyx Triangle Ring",
+    "category": "rings",
+    "price": 6215,
+    "mainImage": "/Earings.jpg",
+    "galleryImages": [],
+    "description": "Sharp, geometric style with a punk-luxe aesthetic."
+  },
+  {
+    "id": 7,
+    "title": "Dextera Pavé Ring",
+    "category": "rings",
+    "price": 7899,
+    "mainImage": "/e1.jpg",
+    "galleryImages": [],
+    "description": "Industrial elegance with intricate gold-tone plating."
+  },
+  {
+    "id": 8,
+    "title": "Millenia Trilliant Ring",
+    "category": "rings",
+    "price": 10200,
+    "mainImage": "/e2.jpg",
+    "galleryImages": [],
+    "description": "A wardrobe essential featuring a single trilliant-cut stone."
+  },
+  {
+    "id": 9,
+    "title": "Lilia Butterfly Ring",
+    "category": "rings",
+    "price": 7900,
+    "mainImage": "/e3.jpg",
+    "galleryImages": [],
+    "description": "Delicate butterfly motif representing hope and change."
+  },
+  {
+    "id": 10,
+    "title": "Hyperbola Infinity Ring",
+    "category": "rings",
+    "price": 11000,
+    "mainImage": "/ever.jpg",
+    "galleryImages": [],
+    "description": "Complex interwoven curves symbolize eternal love."
+  },
+  {
+    "id": 11,
+    "title": "Stilla Round Ring",
+    "category": "rings",
+    "price": 5100,
+    "mainImage": "/ever.jpg",
+    "galleryImages": [],
+    "description": "Dainty gold-tone band with a sapphire-blue center."
+  },
+  {
+    "id": 12,
+    "title": "Gema Flower Ring",
+    "category": "rings",
+    "price":14500,
+    "mainImage": "/ever.jpg",
+    "galleryImages": [],
+    "description": "A vibrant garden of multi-colored crystals."
+  },
+  {
+    "id": 13,
+    "title": "Una Angel Ring",
+    "category": "rings",
+    "price":8200,
+    "mainImage": "/ever.jpg",
+    "galleryImages": [],
+    "description": "Heart-shaped crystal work in a rhodium finish."
+  },
+  {
+    "id": 14,
+    "title": "Idyllia Clover Ring",
+    "category": "rings",
+    "price": 9900,
+   "mainImage": "/ever.jpg",
+    "galleryImages": [],
+    "description": "Four-leaf clover design crafted from pink precision-cut stones."
+  },
+  {
+    "id": 15,
+    "title": "Lucent Magnet Ring",
+    "category": "rings",
+    "price": 15000,
+    "mainImage": "/ever.jpg",
+    "galleryImages": [],
+    "description": "Contemporary magnetic closure with full-cut crystals."
+  },
+  {
+    "id": 16,
+    "title": "Rare Narrow Ring",
+    "category": "rings",
+    "price": 4200,
+    "mainImage": "/ever.jpg",
+    "description": "Minimalist band perfect for stacking with other styles."
+  },
+  {
+    "id": 17,
+    "title": "Signum Swan Ring",
+    "category": "rings",
+    "price": 10800,
+    "mainImage": "/ever.jpg",
+    "galleryImages": [],
+    "description": "The iconic Aurielle swan in brilliant blue pavé."
+  },
+  {
+    "id": 18,
+    "title": "Harmonia Floating Ring",
+    "category": "rings",
+    "price":13400,
+   "mainImage": "/ever.jpg",
+    "galleryImages": [],
+    "description": "Creates the illusion of crystals floating on the hand."
+  },
+  {
+    "id": 19,
+    "title": "Octagon Solitaire Ring",
+    "category": "rings",
+    "price": 18200,
+    "mainImage": "/ever.jpg",
+    "galleryImages": [],
+    "description": "High-carat precision cut for maximum light refraction."
+  },
+  {
+    "id": 20,
+    "title": "Chroma Sculpted Ring",
+    "category": "rings",
+    "price": 11900,
+    "mainImage": "/ever.jpg",
+    "galleryImages": [],
+    "description": "Bold modern architecture meets fine jewelry craft."
+  }
+]

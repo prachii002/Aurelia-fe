@@ -3,7 +3,7 @@ import GiftGuideData from '../Data/GiftGuide.json';
 
 // Import Swiper React components and styles
 import { Swiper, SwiperSlide } from 'swiper/react';
-import { Navigation, Pagination } from 'swiper/modules';
+import { Autoplay, Navigation, Pagination } from 'swiper/modules';
 import 'swiper/css';
 import 'swiper/css/navigation';
 import 'swiper/css/pagination';
@@ -23,7 +23,9 @@ const Guide = () => {
 
             {/* Swiper Slider */}
             <Swiper
-                modules={[ Pagination]}
+                modules={[Autoplay, Pagination]}
+                speed={2000}
+                autoplay = { { delay: 2000, disableOnInteraction: false } }
                 loop = {true}
                 spaceBetween={50}
                 slidesPerView={2} // Mobile default
